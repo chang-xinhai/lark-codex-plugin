@@ -1,6 +1,6 @@
 {
   "name": "lark",
-  "version": "1.0.100+official.71f8b946f483",
+  "version": "1.0.100+official.0a061e4c811d",
   "description": "Codex plugin wrapper for official Lark/Feishu lark-cli skills.",
   "author": {
     "name": "chang-xinhai"
