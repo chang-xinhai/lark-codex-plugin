@@ -2,7 +2,7 @@
   "source": "github",
   "source_repo": "https://github.com/larksuite/cli.git",
   "source_ref": "main",
-  "source_commit": "ed1250820a5838b150a94488a8ecde50a0bdf009",
+  "source_commit": "7f640c3ba298099fe0234e110da1b8eab00b5d79",
   "package_version": "1.0.101",
   "skill_count": 25,
   "skills": [
@@ -32,5 +32,5 @@
     "lark-workflow-meeting-summary",
     "lark-workflow-standup-report"
   ],
-  "synced_at_utc": "2026-12-12T03:27:16+00:00"
+  "synced_at_utc": "2026-12-22T03:22:22+00:00"
 }
